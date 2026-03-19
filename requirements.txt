@@ -1,0 +1,8 @@
+flask
+flask-sqlalchemy
+pytesseract
+Pillow
+numpy
+werkzeug
+openpyxl
+requests
